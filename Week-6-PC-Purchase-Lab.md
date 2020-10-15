@@ -8,9 +8,10 @@ With the current semester, most of the classes will be held online as well as cl
 
 | Computer Component  | Quantity | Price | Rationale for Component |
 | ----------- | ----------- | ----------- | ----------- |
-| 10th Gen Intel® Core™ i7-10700 processor(8-Core, 16M Cache, 2.9GHz to 4.8GHz)  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
+| 10th Gen Intel® Core™ i7-10700 processor(8-Core, 16M Cache, 2.9GHz to 4.8GHz)  | 1  |         | This newer version of the i7 comes with 8 cores, 16M Cache and a 2.9-4.8 GHz clock speed. This processor will be more than enough to handle the large variety of tasks at hand. The most notable example I have is Virtual Machines as I’ve used the software before. This processor will run VMs fluently which overall means it should be able to run any class required software.
+     |
+| 8GB, 8Gx1, DDR4  | Content Cell  |         | Rationale     |
+| 1TB 7200RPM 3.5" SATA HDD  | Content Cell  |         | Rationale     |
+| Windows 10 Pro 64-bit  | Content Cell  |         | Rationale     |
+| 2933 Memory  | Content Cell  |         | Rationale     |
 | Total Cost      |                       |         $799.00           |                     |   
