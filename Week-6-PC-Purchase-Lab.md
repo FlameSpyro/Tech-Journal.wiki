@@ -4,14 +4,11 @@ With the current semester, most of the classes will be held online as well as cl
 
 ## Table
 
-*With the Machine being pre-purchased, the components are not broken down by price so the price tab will be left blank and the cost will be left at the bottom.
+*With the Machine being pre-purchased, the components are not broken down by price so the price tab will be left blank and the cost will be left at the bottom and the motherboard will be absent.
 
 | Computer Component  | Quantity | Price | Rationale for Component |
 | ----------- | ----------- | ----------- | ----------- |
-| Content Cell  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
-| Content Cell  | Content Cell  |         | Rationale     |
+| 10th Gen Intel® Core™ i7-10700 processor(8-Core, 16M Cache, 2.9GHz to 4.8GHz)  | Content Cell  |         | Rationale     |
 | Content Cell  | Content Cell  |         | Rationale     |
 | Content Cell  | Content Cell  |         | Rationale     |
 | Content Cell  | Content Cell  |         | Rationale     |
