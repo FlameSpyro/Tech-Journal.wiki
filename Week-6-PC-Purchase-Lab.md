@@ -4,6 +4,8 @@ With the current semester, most of the classes will be held online as well as cl
 
 ## Table
 
+*With the Machine being pre-purchased, the components are not broken down by price so the price tab will be left blank and the cost will be left at the bottom.
+
 | Computer Component  | Quantity | Price | Rationale for Component |
 | ----------- | ----------- | ----------- | ----------- |
 | Content Cell  | Content Cell  |         | Rationale     |
@@ -14,4 +16,4 @@ With the current semester, most of the classes will be held online as well as cl
 | Content Cell  | Content Cell  |         | Rationale     |
 | Content Cell  | Content Cell  |         | Rationale     |
 | Content Cell  | Content Cell  |         | Rationale     |
-| Total Cost      |                       |                   |           $799.00           |   
+| Total Cost      |                       |         $799.00           |                     |   
