@@ -1,4 +1,4 @@
-### Chapter 14: Introduction to Operating Systems
+# Chapter 14: Introduction to Operating Systems
 
 ## 32 Bit VS. 64 Bit Operating System
 
