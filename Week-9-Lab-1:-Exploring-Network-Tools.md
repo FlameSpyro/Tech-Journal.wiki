@@ -1,3 +1,6 @@
+
+**Assignment:** https://docs.google.com/document/d/1PAE3Fc22RGM0R4Lr31AV46lyGna7axH9KEvDW5o-a40/edit#
+
 # **nslookup**
 
 1. Click on the magnifying glass in the Windows taskbar and type ‘cmd’. Open the Command Prompt application that pops up.
