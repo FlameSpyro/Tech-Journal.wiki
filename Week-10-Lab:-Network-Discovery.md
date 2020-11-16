@@ -61,7 +61,7 @@ Start Zenmap and set the Target to the range of your network and set the “Prof
 
 SUBMISSION: What is the nmap command displayed in the Command window?
 
-_nmap -sn 184.171.152.1 - 184.171.152.254_
+_nmap -sn 184.171.152.1-254
 
 SUBMISSION: Look at the Nmap Options Summary Page. What does the option –sn specify?
 
@@ -70,11 +70,11 @@ _Ping Scan: Disable Port Scan_
 Click Scan and wait for your scan to complete. Provide a synopsis of your results including:
 
 1) the number of hosts scanned
-_2_
+_255_
 2) the number that are up
-_0 up_
+_54 up_
 3) how long the scan took.
-_8.71 Seconds_
+_24.09 Seconds_
 
 
 
@@ -84,7 +84,7 @@ Change the Profile to Quick Scan.
 
 SUBMISSION:What is the nmap command displayed in the Command window?
 
-_nmap -T4 -F 184.171.152.1 - 184.171.152.254_
+_nmap -T4 -F 184.171.152.1-254
 
 SUBMISSION: Look at the Nmap Options Summary Page. What do the options –T4 and -F mean?
 
@@ -93,13 +93,14 @@ _-F is Fast Mode, scanning fewer ports than a default scan. -T can be set from 0
 SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results (use the table below) including:
 
 1) the number of hosts scanned
-_2 ips_
+_254 ips_
 2) the number that are up
-_0 host_
+_54 host_
 3) how long the scan took
-_8.91 Seconds_
+_126.33 Seconds_
 4) explain what is different about these results versus the ping scan.  Provide details in your response.  What specifically is different?
-_More likely because of my ethernet connection I'm only getting similar results. What this is supposed to do overall is provide a faster result while showing a lesser number of results to save time._
+
+_ What this does overall is provide a faster result while showing a lesser number of results to save time._
 
 
 # Regular Scan
@@ -108,17 +109,17 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 
 SUBMISSION: What is the nmap command displayed in the Command window? 
 
-_nmap 184.171.152.1 - 184.171.152.254_
+_nmap 184.171.152.1-254
 
 SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results including:
 1) the number of hosts scanned
-2
+255
 2) the number that are up
-0
+54
 3) how long the scan took
-8.63 seconds
+537.31 seconds
 4) The synopsis for this section must compare the results with the results from above and emphasize any differences. (What differences are there between this scan and the “Quick Scan.”) 
-Goes through the regular process not skipping any ports with the cost of time but the reward of a more accurate scan.
+Goes through the regular process not skipping any ports but it takes so much time for an accurate scan.
 
 
 # Service and OS Detection
@@ -153,7 +154,7 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 Click Scan and wait for your scan to complete.
 Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).
 
-_184.171.152.254_
+_184.171.152.252_
 
 Why did we start this assignment with a ping scan first?
 
