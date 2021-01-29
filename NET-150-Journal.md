@@ -1,1 +1,1 @@
-papaya
+* [Lab 1-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-1)
