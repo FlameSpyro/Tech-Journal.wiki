@@ -3,6 +3,4 @@
 
 * [[SYS-140-01]]
 
-
-***
-# Topics
+* [Net-150](https://github.com/FlameSpyro/Tech-Journal/wiki/NET-150-Journal)
