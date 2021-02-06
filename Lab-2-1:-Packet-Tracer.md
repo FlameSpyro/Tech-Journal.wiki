@@ -1,0 +1,3 @@
+Within this lab we installed the software known as Cisco packet tracer which allows us to create a diagram with devices such as PCs and Switches and modify them to give them a ip address and even open a command prompt to run common commands between each other. Its important to remember on how every device is under a category and also that for creating wires, using the lighting bolt icon creates a recommended that suits the connection between devices.
+
+![](https://www.bleepstatic.com/content/hl-images/2020/10/20/Cisco.jpg) 
