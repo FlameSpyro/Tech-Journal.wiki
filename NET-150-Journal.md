@@ -5,3 +5,4 @@
 * [Lab 4-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.1:-Simple-Routing-Lab)
 * [Lab 4-2](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.2:-Observing-ARP-in-Packet-Tracer)
 * [Lab 4-3](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.3:-Simple-2-Network)
+* [Lab 5-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-5.1:-Simple-Routing-Lab)
