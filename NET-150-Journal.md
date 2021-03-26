@@ -8,3 +8,4 @@
 * [Lab 5-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-5.1:-Simple-Routing-Lab)
 * Finish lab 6
 * [Lab 7-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-7.1)
+* [Lab 9-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-9.1:-Static-Routing)
