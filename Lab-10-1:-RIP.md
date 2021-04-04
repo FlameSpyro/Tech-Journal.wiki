@@ -1,0 +1,3 @@
+## **Review**
+
+This lab was pretty simple as I already messed with routing before. Its important to remember getting into config mode which is the command "enable" then "config terminal". Other commands learned was how to CLI rips which is important. Commands include "router rip" to start followed by the version so "version 2" finally to add a network simply do the command "network 10.10.10.0". The only real issue I ran into was the simulation details. The instructions says v2 section is there, so maybe I fell for an easy error? I'm not sure how to fix it as I feel like I did everything right, even doing the config again didn't fix it.
