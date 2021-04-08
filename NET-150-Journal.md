@@ -6,7 +6,8 @@
 * [Lab 4-2](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.2:-Observing-ARP-in-Packet-Tracer)
 * [Lab 4-3](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.3:-Simple-2-Network)
 * [Lab 5-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-5.1:-Simple-Routing-Lab)
-* Finish lab 6
+* [Lab 6-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-6.1-Subnetting-Chart)
 * [Lab 7-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-7.1)
 * [Lab 9-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-9.1:-Static-Routing)
 * [Lab 10-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-10-1:-RIP)
+* [Lab 11-1*](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-11.1-VLAN)
