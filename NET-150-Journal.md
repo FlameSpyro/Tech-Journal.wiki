@@ -11,3 +11,5 @@
 * [Lab 9-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-9.1:-Static-Routing)
 * [Lab 10-1](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-10-1:-RIP)
 * [Lab 11-1*](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-11.1-VLAN)
+* 
+* [Lab 12-2](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-12-2:-Building-a-WLAN)
