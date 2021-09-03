@@ -4,3 +4,5 @@
 * [[SYS-140-01]]
 
 * [Net-150](https://github.com/FlameSpyro/Tech-Journal/wiki/NET-150-Journal)
+
+* [SYS-255](https://github.com/FlameSpyro/Tech-Journal/wiki/SYS255-Tech-Journal)
