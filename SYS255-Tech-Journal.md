@@ -7,3 +7,4 @@
 ###    * [Lab 4.2: Linux Users/Groups](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.2:-Linux-File-Permissions)
 ###    * [Lab 4.3: Secure SSH](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.3:-Secure-SSH)
 ### * [Lab 7: Server Core/Remote Admin](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-7:-Server-Core-Remote-Admin)
+### * [Week 8: DCHP Down!](https://github.com/FlameSpyro/Tech-Journal/wiki/Week-8:-DHCP-IS-DOWN!!!)
