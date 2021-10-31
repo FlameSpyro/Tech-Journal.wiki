@@ -8,3 +8,4 @@
 ###    * [Lab 4.3: Secure SSH](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-4.3:-Secure-SSH)
 ### * [Lab 7: Server Core/Remote Admin](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-7:-Server-Core-Remote-Admin)
 ### * [Week 8: DCHP Down!](https://github.com/FlameSpyro/Tech-Journal/wiki/Week-8:-DHCP-IS-DOWN!!!)
+### * [Week 8: APACHE](https://github.com/FlameSpyro/Tech-Journal/wiki/Week-8:-Apache-Lab)
