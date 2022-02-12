@@ -40,6 +40,7 @@ network:
 # Conclusion
 Setting up WordPress was only tricky as you need to copy code from a notepad to putty using VIM which can be looked up super easily. The lab as stated before is super easy to set up after the ubuntu OS is set up properly. Use this future me as a guide to save you from insanity.
 
+![](https://developers.redhat.com/sites/default/files/styles/article_feature/public/blog/2014/05/homepage-docker-logo.png?itok=zx0e-vcP)
 
 
 
