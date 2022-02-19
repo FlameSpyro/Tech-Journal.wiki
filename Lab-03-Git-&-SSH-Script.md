@@ -57,6 +57,8 @@ As of the time of writing this, the scripting is running into some errors due to
 # **Conclusion**
 This lab is fairly simple if you know where your directories are. I find the concept of updating github from a command prompt to be both fun and interesting. My struggle/weakness in this lab comes to the cripting part. I am not good at scripting to come up with scripts on my own and need to practice more through external sources. 
 
+![](https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png)
+
 
 
 
