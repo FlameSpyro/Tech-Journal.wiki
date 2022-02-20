@@ -29,7 +29,9 @@ An image that allows managing docker containers within the popular game Minecraf
 10. Containers will appear as big blue blocks that can be managed within the world.
 
 # Video
+**[Google Video link!](https://drive.google.com/file/d/1X1eOm7wfHzm-6w2rBBmTq0m2Vfzwow97/view?usp=sharing)**
 
+![](https://github.com/docker/dockercraft/raw/master/docs/img/logo.png?raw=true)
 
 	
 	
