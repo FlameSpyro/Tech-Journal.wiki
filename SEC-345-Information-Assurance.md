@@ -1,2 +1,1 @@
-* Chapter 1
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fonlinedegrees.sandiego.edu%2Finformation-assurance-vs-cybersecurity%2F&psig=AOvVaw21gWzgfIyRI9yfZqBGAeBz&ust=1664285079410000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCND_7JvHsvoCFQAAAAAdAAAAABAD)
+* [1: Bias and RMF ](https://github.com/FlameSpyro/Tech-Journal/wiki/Tech-Journal-1)
