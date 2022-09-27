@@ -32,23 +32,23 @@
 
 ## RMF Task
 
-1. **Risk Management Roles**
-* To ensure the lack of conflicts when it comes to interest when a person is assigned to multiple risk management roles. Also, combining roles which requires much consideration based upon the required expertise in order to fulfill the proper role.
+1. **Preparation**
+The first step would be to plan out and lay out the groundwork for the following steps. For example, say a medical center is being established, what would be important to protect? What security measures would be good to have?
 
-2. **Risk Management Strategy**
-* The information on risky decisions and how certain privacy and security risk are properly tackled.
+2. **Categorization**
+This is where we would break down the information and devices into categories depending on security risk levels. As of writing this, I would organize them into tiers. This helps with a smoother setup in the following step.
 
-3. **Risk Assessment-Organization**
-* This step considers the sorting of the risk that can come up within the operation of information systems. This also includes the consideration of factors that are within an environment. 
+3. **Selecting Security Controls**
+From the categories, we created in the previous step, its good to plan out what measures could be added to protect each tier. Which one needs the most? Which ones need easy management? 
 
-4. **Organizationally-Tailored Control Baselines and Cybersecurity Framework Profiles**
-* An optional step that includes the tailoring of policies to each device to align with the required security documentation.
+4. **Implement the Security**
+This step just involves now physically implementing the proper security control to each tier. This could also be a good double-check for any good security ideas to be included or added on.
 
-5. **Common Control Identification**
-* To determine that the controls are installed/running properly and producing the required results.
+5. **Assess Security Controls**
+Now that everything is implemented, it's now time to double-check to make sure everything is up and running to prevent an accidental hole through errors!
 
-6. **Impact Level Prioritization**
-* Another optional step that involves the authorization of information system operation is based on a determination of the risk to assets.
+6.  **Authorization**
+In this step, you need to authorize the system, a process that must be made by a senior official at the community medical practice example. It provides accountability by requiring the senior management to make the decision of if the security and privacy risk is acceptable to the business. 
 
-7. **Continous Monitoring Strategy**
-* To maintain the security authorization of an information system over a long period of time is in a maintainable environment.
+7. **Monitoring**
+Last but not least would be to constantly monitor the newly implemented security controls in the field. Just because a system is well secured and setup doesn't mean there isn't a blindspot. Having proper monitoring through a system by proper antivirus and updates along with backups. Or in the case that something somehow slips by and allows for a chance to spot and react to the breach in security.
