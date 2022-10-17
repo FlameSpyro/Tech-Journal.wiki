@@ -4,7 +4,8 @@
 One of the first strategies to tackle would be to the topic of accepting the fact that there is indeed risk or holes within a company's existing system. The issue is that some companies don't really jump on the opportunity to protect from potential risk as the cost may not seem worth it to them. Accepting the risk and doubling down on protection is extremely worthwhile when protecting data.
 
 ## Avoidance
-This is simply the act of finding a simple workaround. This could simply be just googling a more popular alternative software that can be much more protective or cheaper overall. One sub-category would include **risk deterrence** which is the implementation of measures to turn people who could cause risk away. Such examples would be the hospital example and having the server rooms guarded by a security camera showing that the person is being recorded.
+This is simply the act of finding a simple workaround. This could simply be just googling a more popular alternative software that can be much more protective or cheaper overall. One sub-category would include **risk deterrence** which is the implementation of measure
+res to turn people who could cause risk away. Such examples would be the hospital example and having the server rooms guarded by a security camera showing that the person is being recorded.
 
 ## Transference
 The process of spreading and transferring the impacts of risk into other sources or branches. This could be through means of outsourcing to insurance companies or other services such as cloud services or DDos prevention software.
@@ -38,5 +39,6 @@ This is usually during the process that occurs after the implementation of a sec
 ## Total Risk
 The calculated amount of risk that would exist if there were no countermeasures or any security whatsoever.
 
+![Risk-Management-Framework](https://user-images.githubusercontent.com/70916199/196208419-070096ec-6554-4e11-b098-3965cb59b98d.png)
 
 
