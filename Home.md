@@ -12,3 +12,5 @@
 * [SEC-345](https://github.com/FlameSpyro/Tech-Journal/wiki/SEC-345-Information-Assurance)
 
 * [SEC 350 Enterprise and Network Security Controls](https://github.com/FlameSpyro/Tech-Journal/wiki/SEC-350-Enterprise-and-Network-Security-Controls)
+
+* [SEC-335 Ethical Hacking](https://github.com/FlameSpyro/Tech-Journal/wiki/_new)
