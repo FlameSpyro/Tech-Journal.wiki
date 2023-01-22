@@ -1,1 +1,1 @@
-* a
+* [Lab 1.1 Routing and DMZ](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-1.1-Routing-and-DMZ)
