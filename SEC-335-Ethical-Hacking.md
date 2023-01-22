@@ -1,1 +1,1 @@
-* 
+* [Week 1](https://github.com/FlameSpyro/Tech-Journal/wiki/Proper-tool-usage)
