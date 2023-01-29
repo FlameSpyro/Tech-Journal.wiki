@@ -1,1 +1,1 @@
-* 
+* [Activity 2.1 Host Discovery](https://github.com/FlameSpyro/Tech-Journal/wiki/Activity-2.1-Host-Discovery)
