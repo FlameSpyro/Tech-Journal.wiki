@@ -14,3 +14,5 @@
 * [SEC 350 Enterprise and Network Security Controls](https://github.com/FlameSpyro/Tech-Journal/wiki/SEC-350-Enterprise-and-Network-Security-Controls)
 
 * [SEC-335 Ethical Hacking](https://github.com/FlameSpyro/Tech-Journal/wiki/Ethical-Hacking-Home)
+
+* [Net-330: Network Design](https://github.com/FlameSpyro/Tech-Journal/wiki/Net-330:-Network-Design)
