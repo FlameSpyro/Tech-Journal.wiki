@@ -58,6 +58,7 @@ yum install osquery
 </ossec_config>
 ```
 * On Wazuh, move to the module settings (Dropdown > Settings > Modules) and enable the Osquery setting to enable the module that will filter and report from agents running it.
+![image](https://user-images.githubusercontent.com/70916199/221735360-891860b6-c8e6-4c4d-915d-fd3993e31783.png)
 * Moving to said module should already have events and flags popping up. If not, then either move to troubleshoot or double check the interval in case it's set to an hour or longer.
 
 ## Troubleshooting
