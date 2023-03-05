@@ -5,6 +5,6 @@
 * [Assignment 5.1 - Breaking into Kali](https://github.com/FlameSpyro/Tech-Journal/wiki/Assignment-5.1---Breaking-into-Kali)
 * [Lab 5.1 - Password Guessing](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-5.1---Password-Guessing)
 * [Reading 5.1 - Week 6 Prep](https://github.com/FlameSpyro/Tech-Journal/wiki/Reading-5.1---Week-6-Prep)
-
+* [Lab 6-1: Cracking Linux Passwords with JtR and Hashcat](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-6.1-Cracking-Linux-Passwords-with-JtR-and-Hashcat)
 ## Other
 [Dragons Loot](https://github.com/FlameSpyro/Tech-Journal/wiki/Password-list!-(loot))
