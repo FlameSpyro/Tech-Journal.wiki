@@ -6,6 +6,7 @@
 * [Lab 5.1 - Password Guessing](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-5.1---Password-Guessing)
 * [Reading 5.1 - Week 6 Prep](https://github.com/FlameSpyro/Tech-Journal/wiki/Reading-5.1---Week-6-Prep)
 * [Lab 6-1: Cracking Linux Passwords with JtR and Hashcat](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-6.1-Cracking-Linux-Passwords-with-JtR-and-Hashcat)
-* [Lab 7-1: WebShells](https://github.com/FlameSpyro/Tech-Journal/wiki/Week-7:-Assignment-7.1-WebShells)
+* [Assignment 7-1: WebShells](https://github.com/FlameSpyro/Tech-Journal/wiki/Week-7:-Assignment-7.1-WebShells)
+* [Lab 7-1 Exploiting pippin.shire.org](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-7.1---Exploiting-pippin.shire.org-(10.0.5.25))
 ## Other
 [Dragons Loot](https://github.com/FlameSpyro/Tech-Journal/wiki/Password-list!-(loot))
