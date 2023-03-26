@@ -8,5 +8,7 @@
 * [Lab 6-1: Cracking Linux Passwords with JtR and Hashcat](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-6.1-Cracking-Linux-Passwords-with-JtR-and-Hashcat)
 * [Assignment 7-1: WebShells](https://github.com/FlameSpyro/Tech-Journal/wiki/Week-7:-Assignment-7.1-WebShells)
 * [Lab 7-1 Exploiting pippin.shire.org](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-7.1---Exploiting-pippin.shire.org-(10.0.5.25))
+* [Lab 8-1: Weevely](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-8.1-Weevely)
+* [Lab 8-2: Reverse Shells](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-8.2---Reverse-Shells)
 ## Other
 [Dragons Loot](https://github.com/FlameSpyro/Tech-Journal/wiki/Password-list!-(loot))
