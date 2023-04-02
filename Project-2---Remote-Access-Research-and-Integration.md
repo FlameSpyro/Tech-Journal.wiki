@@ -1,5 +1,5 @@
 # Project 2 - Remote Access Research and Integration
-* [Video Demonstration](https://drive.google.com/drive/u/1/folders/1aTZlx4QjzDYUzey0e0ShHdmRrd9bkn3x)
+* [Video Demonstration](https://drive.google.com/file/d/1E6C4mf9XXJ4XLWOjWkCTeEvEGXhEUoLM/view?usp=sharing)
 ### Objective
 * We have a new person coming in and they need admin access to the mgmt02 system. To do this a VPN and rdp will be used
 
