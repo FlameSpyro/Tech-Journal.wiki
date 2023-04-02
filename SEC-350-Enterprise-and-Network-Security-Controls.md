@@ -6,5 +6,5 @@
 * [Lab 6.1: Port Forwarding and Jump Boxes](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes)
 * [Lab 7.1 Assessment Preparation!](https://github.com/FlameSpyro/Tech-Journal/wiki/7.1-Assessment-Preparation)
 ## Projects
-[Project 1 - Osquery to Wazuh](https://github.com/FlameSpyro/Tech-Journal/wiki/Project1:-Osquery)
-[Project 2 - Remote Access VPN](https://github.com/FlameSpyro/Tech-Journal/wiki/Project-2---Remote-Access-Research-and-Integration)
+* [Project 1 - Osquery to Wazuh](https://github.com/FlameSpyro/Tech-Journal/wiki/Project1:-Osquery)
+* [Project 2 - Remote Access VPN](https://github.com/FlameSpyro/Tech-Journal/wiki/Project-2---Remote-Access-Research-and-Integration)
