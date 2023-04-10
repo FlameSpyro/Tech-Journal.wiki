@@ -5,6 +5,7 @@
 * [Lab 5.1: Wazuh WAF](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-5.1-Wazuh-WAF)
 * [Lab 6.1: Port Forwarding and Jump Boxes](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes)
 * [Lab 7.1 Assessment Preparation!](https://github.com/FlameSpyro/Tech-Journal/wiki/7.1-Assessment-Preparation)
+* [Lab 10-1 Windows Logging](https://github.com/FlameSpyro/Tech-Journal/wiki/Lab-10.1---Windows-Logging)
 ## Projects
 * [Project 1 - Osquery to Wazuh](https://github.com/FlameSpyro/Tech-Journal/wiki/Project1:-Osquery)
 * [Project 2 - Remote Access VPN](https://github.com/FlameSpyro/Tech-Journal/wiki/Project-2---Remote-Access-Research-and-Integration)
