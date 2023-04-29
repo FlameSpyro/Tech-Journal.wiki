@@ -13,7 +13,7 @@
 ***
 
 
-## Wazuh setup
+## [Wazuh Setup](https://wazuh.com/blog/monitoring-windows-task-scheduler-to-detect-attack-persistence/)
 * So for our detection tool we just used wazuh which required a bit of setup and configuration before we could do anything.
 * First we needed to install sysmon on our target machines
 * **Note** ensure the XML is already on your machine which can be found [here](https://wazuh.com/resources/blog/emulation-of-attack-techniques-and-detection-with-wazuh/sysmonconfig.xml)
