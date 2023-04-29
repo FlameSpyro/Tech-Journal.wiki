@@ -111,7 +111,9 @@ wazuh_command.remote_commands=1
 ```
 systemctl restart wazuh-manager
 ```
-* Also restart the ossec agent through the services application on wks01
+* Also restart the Wazuh service through the services application on wks01
+![image](https://user-images.githubusercontent.com/70916199/235320133-e9f33b37-1540-46b1-90e0-d3287a7d107b.png)
+
 
 
 ***
