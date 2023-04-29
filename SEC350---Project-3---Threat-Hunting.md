@@ -1,6 +1,6 @@
 # SEC350 - Project 3 - Threat Hunting
-**(Partner: Max Braylyan)**
-**[Video Demonstration](https://drive.google.com/file/d/1_61DzatFN0zIGrUeAeNihnB6otZMUKUs/view?usp=sharing)**
+* **(Partner: Max Braylyan)**
+* **[Video Demonstration](https://drive.google.com/file/d/1_61DzatFN0zIGrUeAeNihnB6otZMUKUs/view?usp=sharing)**
 
 ## Introduce your threat actor and the specific TTPs you are looking for.  Who are they and what is their attribution and motivation.  Provide an overview of a specific incident attributed to this attacker. (5 Points)
 * The actor we're doing is the APT called "BRONZE BUTLER". The main TTPs that we're focusing on are Screen Capture (T1113), Scheduled Task (T1053.002 and T1053.005) and Command and Scripting Interpreter: Powershell (T1059.001). The goal is to simulate Screen Capture and System Time Discovery through Scheduled Tasks. BRONZE BUTLER is a Chinese cyber espionage group that tends to target Japanese organizations affiliated with the government, biotechnology, electronic manufacturing and industrial chemistry. An example of a specific incident would be Operation ENDTRADE. The general flow of the attack involved spearphishing for malware delivery, the creation of decoy documents designed to be opened with flashy filenames, and the use of steganography to hide malware payloads in photos. 
