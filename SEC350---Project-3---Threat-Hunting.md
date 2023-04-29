@@ -30,6 +30,15 @@
 </agent_config>
 
 ```
+* On the built-in, default group add the following:
+```
+<agent_config os="windows">
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+</agent_config>
+```
 
 * Now that the group has been set up we need to add rules to the local_rules.xml file and add proper rules that will cause Wazuh to pick up a scheduled task on any device within the _windows_ group:
 * Heres what we added:
@@ -78,6 +87,10 @@ for /f "delims=" %%a in ('powershell -command "$logInput = Read-Host; Write-Outp
 )
 
 powershell -command "$string = '%input%'; $match = select-string 'HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Schedule\\\\TaskCache\\\\Tree.*\\\\(\S*)\\r\\n' -inputobject $string; $taskName = $match.Matches.groups[1].value; $task = Get-ScheduledTask | where TaskName -EQ $taskName; $jsonTask = $task.Actions | ConvertTo-Json -Compress; try{$stream = [System.IO.StreamWriter]::new( '%logFile%', $true );'{\"ScheduledTaskAR\": ' + $jsonTask + ', \"TaskName\": \"' + $taskName + '\"}' | ForEach-Object{ $stream.WriteLine( $_ ) }}finally{$stream.close()}; exit"
+```
+* Located in the ossec folder under Program files(x86) look for a document called ``C:\Program Files (x86)\ossec-agent\local_internal_options.conf`` and add the following
+```
+wazuh_command.remote_commands=1
 ```
 * Lastly, we configured the ossec configuration files at` /var/ossec/etc/ossec.conf`
 ```
