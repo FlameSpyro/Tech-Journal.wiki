@@ -9,3 +9,4 @@
 ## Projects
 * [Project 1 - Osquery to Wazuh](https://github.com/FlameSpyro/Tech-Journal/wiki/Project1:-Osquery)
 * [Project 2 - Remote Access VPN](https://github.com/FlameSpyro/Tech-Journal/wiki/Project-2---Remote-Access-Research-and-Integration)
+* [Project 3 - Threat Hunting](https://github.com/FlameSpyro/Tech-Journal/wiki/SEC350---Project-3---Threat-Hunting)
