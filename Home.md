@@ -16,3 +16,5 @@
 * [SEC-335 Ethical Hacking](https://github.com/FlameSpyro/Tech-Journal/wiki/Ethical-Hacking-Home)
 
 * [Net-330: Network Design](https://github.com/FlameSpyro/Tech-Journal/wiki/Net-330:-Network-Design)
+
+* [SYS-320 Automation/Scripting](https://github.com/FlameSpyro/Tech-Journal/wiki/Sys%E2%80%90320:-Automation-&-Scripting)
