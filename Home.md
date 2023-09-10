@@ -19,4 +19,4 @@
 
 * [SYS-320 Automation/Scripting](https://github.com/FlameSpyro/Tech-Journal/wiki/Sys%E2%80%90320:-Automation-&-Scripting)
 
-* [SEC-480](https://github.com/FlameSpyro/Tech-Journal/wiki/Sec480%E2%80%90Ethical-Hacking-2)
+* [SEC-480: Ethack 2](https://github.com/FlameSpyro/Tech-Journal/wiki/Sec480%E2%80%90Ethical-Hacking-2)
