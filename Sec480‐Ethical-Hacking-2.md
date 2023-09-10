@@ -1,1 +1,1 @@
-a
+* [Lab 1.1: Warmup](https://github.com/FlameSpyro/Tech-Journal/wiki/Target-1.1:-Warmup!)
