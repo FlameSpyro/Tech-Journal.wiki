@@ -178,5 +178,12 @@ Xubuntu
 * On xubuntu(WAN) use the `arp- a` command to allow us to see vyos1 information
 
 ## MfA
-* A simple `ssh user@10.0.17.x` will allow us to connect as usual but will require an extra code that we can get off google authenticator
+* A simple `ssh user@10.0.17.x` will allow us to connect as usual but will require an extra code that we can get off google authenticator!
 
+## Lan Tracepath
+Running `tracepath 10.0.17.x` on xubuntu(lan) will allow us to see the firewall and then using `arp -a`
+
+## Redundancy Check
+For testing I simply turned off vyos1 and then ran through all the test once again to show vyos2 is now in charge.
+
+## Video [Demonstration](https://drive.google.com/file/d/1NdzEUoQCyeF_incxs354-33iFKgIn8Ke/view?usp=drive_link)
