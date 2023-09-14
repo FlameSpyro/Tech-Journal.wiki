@@ -187,3 +187,7 @@ Running `tracepath 10.0.17.x` on xubuntu(lan) will allow us to see the firewall 
 For testing I simply turned off vyos1 and then ran through all the test once again to show vyos2 is now in charge.
 
 ## Video [Demonstration](https://drive.google.com/file/d/1NdzEUoQCyeF_incxs354-33iFKgIn8Ke/view?usp=drive_link)
+
+
+# Reflection
+I think this lab took me longer in the setup part more than anything else. Getting everything back into gear just took me a bit of time just to get used to. I got hung up on xubuntu thinking I made an error when the os just refused to connect me which really stinks. But the multifactor authentication and vrrp was super cool to get all set! Glad that I got that to fully work!
