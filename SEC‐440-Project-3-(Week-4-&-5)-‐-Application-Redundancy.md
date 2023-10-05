@@ -35,6 +35,7 @@ sudo netplan apply
 
 ***
 ## MariaDB on Nodes
+* This is the process that will help install MariaDB a sql database that will let us create databases and tables that we can share accross multiple devices or in this lab, nodes.
 * On all 3 devices:
 ```
 sudo apt-get update
@@ -147,6 +148,7 @@ SELECT * FROM names;
 ***
 
 # Haproxy
+* Now to start connecting the puzzle pieces. Haproxy will let us create load balancing on the 3 clusters and backups incase one goes down the database will live on.
 * On u1:
 ```
 mysql -u root -p
@@ -208,6 +210,7 @@ mysql -h 0.0.0.0 -u haproxy_check -p -e  "show variables like 'hostname'"
 ***
 
 # PHP Creation
+* I ripped this straight from Adam's guide provided as the other stuff I found was too complicated for what we needed to do.
 * This is where I struggled the most and needed to get help from my professor to fix. Make sure to do this on both web01 AND web02
 * To start
 ```
