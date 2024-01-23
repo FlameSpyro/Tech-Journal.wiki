@@ -22,3 +22,5 @@
 * [Sec-440: Systems Security](https://github.com/FlameSpyro/Tech-Journal/wiki/SEC%E2%80%90440:-Systems-Security)
 
 * [SEC-480: Ethack 2](https://github.com/FlameSpyro/Tech-Journal/wiki/Sec480%E2%80%90Ethical-Hacking-2)
+
+* [SYS-360-01: Cloud Administration & Deployment](https://github.com/FlameSpyro/Tech-Journal/wiki/Cloud-Administration-&-Deployment)
